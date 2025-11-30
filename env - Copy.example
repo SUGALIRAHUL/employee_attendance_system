@@ -1,0 +1,114 @@
+# ========================================
+# AttendEase - Environment Variables
+# ========================================
+# Copy this file to .env.local and update with your configuration
+
+# ========================================
+# Application Settings
+# ========================================
+VITE_APP_NAME=AttendEase
+VITE_APP_TITLE=Employee Attendance System
+VITE_APP_DESCRIPTION=Modern employee attendance tracking system
+VITE_ENV=development
+
+# ========================================
+# API Configuration
+# ========================================
+VITE_API_URL=http://localhost:5000/api
+VITE_API_TIMEOUT=30000
+
+# ========================================
+# Environment
+# ========================================
+NODE_ENV=development
+
+# ========================================
+# Database Configuration (PostgreSQL)
+# ========================================
+DATABASE_URL=postgresql://postgres:password@localhost:5432/attendease
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=password
+POSTGRES_DB=attendease
+POSTGRES_PORT=5432
+
+# For MongoDB (if using MongoDB instead)
+# MONGODB_URI=mongodb://localhost:27017/attendease
+# MONGODB_USER=admin
+# MONGODB_PASSWORD=password
+
+# ========================================
+# Session & Authentication
+# ========================================
+SESSION_SECRET=your-secret-key-here-change-in-production
+JWT_SECRET=your-jwt-secret-key-here
+JWT_EXPIRATION=7d
+
+# ========================================
+# CORS Configuration
+# ========================================
+CORS_ORIGIN=http://localhost:5000,http://localhost:3000,http://127.0.0.1:5000
+
+# ========================================
+# Logging
+# ========================================
+LOG_LEVEL=debug
+LOG_FORMAT=combined
+
+# ========================================
+# Email Configuration (Optional)
+# ========================================
+# SMTP_HOST=smtp.gmail.com
+# SMTP_PORT=587
+# SMTP_USER=your-email@gmail.com
+# SMTP_PASSWORD=your-app-password
+# SMTP_FROM=noreply@attendease.com
+
+# ========================================
+# File Upload Configuration
+# ========================================
+MAX_FILE_SIZE=5242880
+UPLOAD_DIR=./uploads
+
+# ========================================
+# Feature Flags
+# ========================================
+ENABLE_DEMO_MODE=true
+ENABLE_SEED_DATA=true
+ENABLE_EMAIL_NOTIFICATIONS=false
+
+# ========================================
+# Frontend Features
+# ========================================
+VITE_ENABLE_CHARTS=true
+VITE_ENABLE_EXPORT=true
+VITE_ENABLE_NOTIFICATIONS=true
+
+# ========================================
+# Security
+# ========================================
+BCRYPT_ROUNDS=10
+PASSWORD_MIN_LENGTH=8
+MAX_LOGIN_ATTEMPTS=5
+LOCK_TIME=15
+
+# ========================================
+# Rate Limiting
+# ========================================
+RATE_LIMIT_WINDOW_MS=900000
+RATE_LIMIT_MAX_REQUESTS=100
+
+# ========================================
+# Sentry Error Tracking (Optional)
+# ========================================
+# SENTRY_DSN=https://your-sentry-key@sentry.io/project-id
+
+# ========================================
+# Google Analytics (Optional)
+# ========================================
+# VITE_GA_ID=G-XXXXXXXXXX
+
+# ========================================
+# Development Tools
+# ========================================
+VITE_DEBUG=false
+DEBUG=app:*
